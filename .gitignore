@@ -1,0 +1,9 @@
+data/
+*.md
+!README.md
+*.docx
+*.log
+__pycache__/
+*.pyc
+.venv/
+.env
